@@ -218,10 +218,10 @@ uv run python -m src.cli
 
 **Example conversation:**
 ```
-You: What is NeuralFlow AI's revenue goal for 2025?
+You: What is Perplexity AI's revenue goal for 2025?
 
   [Calling tool] search_knowledge_base
-    Query: NeuralFlow AI's revenue goal for 2025
+    Query: Perplexity AI's revenue goal for 2025
     Type: hybrid
     Results: 5
   [Search completed successfully]
